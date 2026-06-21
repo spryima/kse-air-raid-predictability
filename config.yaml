@@ -1,0 +1,59 @@
+dataset:
+  path: data/raw/official_data_en.csv
+  commit: 5dcefbb4a4707769980eb4e992f0098fc9584a3f
+  sha256: 4e987c08eb865152df91160c97e729f7287f2ba012935e219e4cd3f12dd580d8
+  required_columns:
+    - oblast
+    - raion
+    - hromada
+    - level
+    - started_at
+    - finished_at
+    - source
+  included_levels: [oblast, raion]
+  excluded_levels: [hromada]
+  excluded_oblasts: [Luhanska oblast]
+
+target:
+  horizon_hours: 6
+  frequency: 1h
+  primary_mode: clear_state_only
+  timezone: Europe/Kyiv
+  panel_start_utc: '2022-04-01T00:00:00Z'
+  panel_end_utc: null
+
+reporting_periods:
+  pre_transition:
+    start: '2022-04-01T00:00:00Z'
+    end: '2025-08-01T00:00:00Z'
+  transition:
+    start: '2025-08-01T00:00:00Z'
+    end: '2025-12-15T00:00:00Z'
+  post_official_rollout:
+    start: '2025-12-15T00:00:00Z'
+    end: null
+
+baseline:
+  smoothing_alpha: 20.0
+  minimum_group_observations: 30
+
+backtest:
+  first_test_month: '2025-06-01T00:00:00Z'
+  last_test_month: '2026-05-01T00:00:00Z'
+  purge_hours: 6
+  training_window_months: 12
+  random_seed: 42
+  minimum_positive_observations: 30
+  minimum_negative_observations: 30
+
+ablation:
+  enabled: true
+  regularization_alpha: 0.0001
+  max_iter: 1000
+  tolerance: 0.001
+  numeric_features:
+    - hours_since_last_onset
+    - onsets_prev_24h
+    - onsets_prev_7d
+    - active_minutes_prev_24h
+    - active_minutes_prev_7d

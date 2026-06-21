@@ -1,0 +1,52 @@
+Stage 1/6: load and clean
+Stage 2/6: create union intervals
+Stage 3/6: build hourly panel
+Stage 4/6: compare target populations
+Stage 5/6: rolling backtest
+Backtest fold 2025-06...
+Completed fold 2025-06: train=173,803, test=14,097
+Backtest fold 2025-07...
+Completed fold 2025-07: train=172,904, test=14,028
+Backtest fold 2025-08...
+Completed fold 2025-08: train=171,605, test=14,821
+Backtest fold 2025-09...
+Completed fold 2025-09: train=171,445, test=13,286
+Backtest fold 2025-10...
+Completed fold 2025-10: train=170,530, test=13,550
+Backtest fold 2025-11...
+Completed fold 2025-11: train=169,570, test=12,855
+Backtest fold 2025-12...
+Completed fold 2025-12: train=168,442, test=13,772
+Backtest fold 2026-01...
+Completed fold 2026-01: train=167,228, test=13,147
+Backtest fold 2026-02...
+Completed fold 2026-02: train=165,986, test=11,504
+Backtest fold 2026-03...
+Completed fold 2026-03: train=164,860, test=12,658
+Backtest fold 2026-04...
+Completed fold 2026-04: train=163,064, test=12,811
+Backtest fold 2026-05...
+Completed fold 2026-05: train=161,284, test=12,726
+Stage 6/6: metrics and reports
+{
+  "dataset_commit": "5dcefbb4a4707769980eb4e992f0098fc9584a3f",
+  "dataset_sha256": "4e987c08eb865152df91160c97e729f7287f2ba012935e219e4cd3f12dd580d8",
+  "raw_rows": 271894,
+  "unique_rows_after_deduplication": 158049,
+  "invalid_interval_rows": 2,
+  "model_input_rows_after_level_and_oblast_exclusions": 138780,
+  "union_interval_rows": 81952,
+  "hourly_panel_rows": 888072,
+  "panel_last_timestamp": "2026-06-20 18:00:00+00:00",
+  "baseline_prediction_rows": 159255,
+  "ablation_prediction_rows": 159255,
+  "primary_target_mode": "clear_state_only"
+}
+
+Baseline overall metrics:
+     n  positives  negatives  prevalence   pr_auc  roc_auc  brier_score  mean_predicted_probability  both_classes_present  meets_minimum_sample_thresholds             model group_type group_value  constant_pr_auc  constant_roc_auc  constant_brier_score  pr_auc_lift  roc_auc_lift  brier_improvement  ece_10_bins
+159255      55401     103854    0.347876 0.752703 0.830635     0.152269                    0.330796                  True                             True seasonal_baseline    overall     overall         0.354582           0.50664              0.227033     0.398121      0.323995           0.074764      0.01708
+
+Ablation overall metrics:
+     n  positives  negatives  prevalence  pr_auc  roc_auc  brier_score  mean_predicted_probability  both_classes_present  meets_minimum_sample_thresholds                              model group_type group_value  constant_pr_auc  constant_roc_auc  constant_brier_score  pr_auc_lift  roc_auc_lift  brier_improvement  ece_10_bins
+159255      55401     103854    0.347876 0.77803 0.842087     0.145129                    0.340598                  True                             True calendar_plus_own_history_logistic    overall     overall         0.354582           0.50664              0.227033     0.423448      0.335447           0.081903     0.011785

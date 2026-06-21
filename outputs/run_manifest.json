@@ -1,0 +1,14 @@
+{
+  "dataset_commit": "5dcefbb4a4707769980eb4e992f0098fc9584a3f",
+  "dataset_sha256": "4e987c08eb865152df91160c97e729f7287f2ba012935e219e4cd3f12dd580d8",
+  "raw_rows": 271894,
+  "unique_rows_after_deduplication": 158049,
+  "invalid_interval_rows": 2,
+  "model_input_rows_after_level_and_oblast_exclusions": 138780,
+  "union_interval_rows": 81952,
+  "hourly_panel_rows": 888072,
+  "panel_last_timestamp": "2026-06-20 18:00:00+00:00",
+  "baseline_prediction_rows": 159255,
+  "ablation_prediction_rows": 159255,
+  "primary_target_mode": "clear_state_only"
+}

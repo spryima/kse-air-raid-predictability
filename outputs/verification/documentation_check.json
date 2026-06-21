@@ -1,0 +1,63 @@
+{
+  "baseline_pr_auc": {
+    "value": 0.752702860240206,
+    "README_contains_4dp": true,
+    "RESULTS_contains_6dp": true
+  },
+  "baseline_roc_auc": {
+    "value": 0.8306352383486907,
+    "README_contains_4dp": true,
+    "RESULTS_contains_6dp": true
+  },
+  "baseline_brier": {
+    "value": 0.152269236067795,
+    "README_contains_4dp": true,
+    "RESULTS_contains_6dp": true
+  },
+  "logistic_pr_auc": {
+    "value": 0.7780302226344279,
+    "README_contains_4dp": true,
+    "RESULTS_contains_6dp": true
+  },
+  "logistic_roc_auc": {
+    "value": 0.8420869416345251,
+    "README_contains_4dp": true,
+    "RESULTS_contains_6dp": true
+  },
+  "logistic_brier": {
+    "value": 0.1451293918356297,
+    "README_contains_4dp": true,
+    "RESULTS_contains_6dp": true
+  },
+  "seasonal_baseline_between": {
+    "between_pr_auc": 0.7447743894358059,
+    "between_roc_auc": 0.8254766999066809,
+    "RESULTS_contains_between_pr": true,
+    "RESULTS_contains_between_roc": true,
+    "RESULTS_contains_perm_pr_upper": true,
+    "RESULTS_contains_perm_roc_upper": true
+  },
+  "calendar_plus_own_history_logistic_between": {
+    "between_pr_auc": 0.7667680261855427,
+    "between_roc_auc": 0.8365250604563605,
+    "RESULTS_contains_between_pr": true,
+    "RESULTS_contains_between_roc": true,
+    "RESULTS_contains_perm_pr_upper": true,
+    "RESULTS_contains_perm_roc_upper": true
+  },
+  "stability_counts": {
+    "pr_months": 12,
+    "pr_oblasts": 19,
+    "roc_months": 9,
+    "roc_oblasts": 16,
+    "brier_months": 11,
+    "brier_oblasts": 20,
+    "RESULTS_contains_all": true
+  },
+  "central_conclusion": {
+    "README": true,
+    "RESULTS": true,
+    "AI_DECISIONS": true
+  },
+  "all_passed": true
+}

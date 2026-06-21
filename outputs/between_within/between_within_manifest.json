@@ -1,0 +1,15 @@
+{
+  "baseline_predictions": "outputs/baseline_oos_predictions.csv.gz",
+  "ablation_predictions": "outputs/ablation_oos_predictions.csv.gz",
+  "n_oos_predictions_per_model": 159255,
+  "group_columns": [
+    "oblast",
+    "test_month"
+  ],
+  "n_groups": 288,
+  "n_permutations": 200,
+  "seed": 20260621,
+  "models_refit": false,
+  "backtest_modified": false,
+  "reproduction_command": "python -m src.between_within_diagnostic --baseline-predictions outputs/baseline_oos_predictions.csv.gz --ablation-predictions outputs/ablation_oos_predictions.csv.gz --output-dir outputs/between_within --permutations 200 --seed 20260621"
+}
